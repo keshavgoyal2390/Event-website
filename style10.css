@@ -1,4 +1,4 @@
-/* ---------- Variables ---------- */
+
 :root {
   --ink: #1b1f3b;
   --ink-soft: #4b5072;
@@ -12,7 +12,6 @@
   --line: #e3e0ef;
 }
 
-/* ---------- Reset ---------- */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -53,7 +52,6 @@ ul {
   max-width: 720px;
 }
 
-/* ---------- Header ---------- */
 .site-header {
   position: sticky;
   top: 0;
@@ -109,7 +107,6 @@ ul {
   color: var(--white);
 }
 
-/* ---------- Buttons ---------- */
 .button {
   display: inline-block;
   background: var(--yellow);
@@ -158,7 +155,6 @@ ul {
   font-size: 15px;
 }
 
-/* ---------- Hero ---------- */
 .hero {
   background: var(--violet);
   background: linear-gradient(135deg, #3b22c9, #6b4cff);
@@ -258,7 +254,6 @@ ul {
   opacity: 0.8;
 }
 
-/* ---------- Sections ---------- */
 .section {
   padding: 80px 0;
 }
@@ -288,7 +283,6 @@ ul {
   margin-bottom: 40px;
 }
 
-/* ---------- Grid ---------- */
 .grid {
   display: grid;
   gap: 24px;
@@ -297,8 +291,6 @@ ul {
 .grid-3 {
   grid-template-columns: repeat(3, 1fr);
 }
-
-/* ---------- Tags ---------- */
 .tag {
   display: inline-block;
   background: #e9e4ff;
@@ -319,7 +311,6 @@ ul {
   color: var(--green);
 }
 
-/* ---------- Events ---------- */
 .event {
   display: flex;
   background: var(--white);
@@ -381,7 +372,6 @@ ul {
   text-decoration: underline;
 }
 
-/* ---------- Features ---------- */
 .feature {
   background: var(--white);
   border-radius: 14px;
@@ -411,7 +401,6 @@ ul {
   color: var(--ink-soft);
 }
 
-/* ---------- Steps ---------- */
 .step {
   text-align: center;
   padding: 10px 20px;
@@ -430,8 +419,6 @@ ul {
   font-weight: 800;
   margin-bottom: 14px;
 }
-
-/* ---------- Testimonials ---------- */
 blockquote {
   background: rgba(255, 255, 255, 0.08);
   border-left: 4px solid var(--yellow);
@@ -451,7 +438,6 @@ cite {
   font-size: 15px;
 }
 
-/* ---------- Pricing ---------- */
 .plan {
   position: relative;
   border: 1px solid var(--line);
@@ -507,7 +493,6 @@ cite {
   white-space: nowrap;
 }
 
-/* ---------- FAQ ---------- */
 .section .narrow h2 {
   margin-bottom: 30px;
 }
@@ -530,7 +515,6 @@ details p {
   color: var(--ink-soft);
 }
 
-/* ---------- Form ---------- */
 .form-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -567,7 +551,6 @@ form .button {
   margin-top: 22px;
 }
 
-/* ---------- Footer ---------- */
 .site-footer {
   background: var(--ink);
   color: var(--white);
@@ -612,7 +595,6 @@ form .button {
   padding: 18px 20px;
 }
 
-/* ---------- Tablet ---------- */
 @media (max-width: 900px) {
   .grid-3 {
     grid-template-columns: 1fr 1fr;
@@ -632,7 +614,6 @@ form .button {
   }
 }
 
-/* ---------- Mobile ---------- */
 @media (max-width: 600px) {
   .grid-3,
   .form-row,
